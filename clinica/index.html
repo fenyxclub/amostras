@@ -23,7 +23,35 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 .btn:hover{background:var(--ink);transform:translateY(-1px)}
 .btn.soft{background:#fff;color:var(--ink);border:1.5px solid #18242022}
 .btn.soft:hover{border-color:var(--sage-d);color:var(--sage-d);background:#fff}
-.hero{padding:44px 0 30px;position:relative}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;color:#fff;padding:0}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 26s ease-in-out infinite alternate;transform-origin:50% 30%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.13) translate(0,2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#4f7a6755 0%,#18242011 38%,#182420ea 90%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:60px;width:100%}
+.hero-in{animation:hin 1.1s cubic-bezier(.2,.8,.3,1) both .15s}
+@keyframes hin{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero .eyebrow{background:#ffffff1f;border:1px solid #ffffff3d;color:#eaf4ee;backdrop-filter:blur(6px)}
+.hero h1{color:#fff;text-shadow:0 2px 30px #18242088}
+.hero h1 em{color:#d7ecdf}
+.hero .lead{color:#e6efe9}
+.bokeh{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.bokeh i{position:absolute;bottom:-16px;border-radius:50%;background:radial-gradient(#ffffffb8,transparent 70%);filter:blur(3px);opacity:0;animation:float2 9s linear infinite}
+.bokeh i:nth-child(1){left:14%;width:14px;height:14px;animation-delay:0s}
+.bokeh i:nth-child(2){left:32%;width:9px;height:9px;animation-delay:2.2s}
+.bokeh i:nth-child(3){left:55%;width:12px;height:12px;animation-delay:4s}
+.bokeh i:nth-child(4){left:72%;width:8px;height:8px;animation-delay:1.1s}
+.bokeh i:nth-child(5){left:87%;width:11px;height:11px;animation-delay:5.6s}
+@keyframes float2{0%{transform:translateY(0);opacity:0}14%{opacity:.75}100%{transform:translateY(-86vh) translateX(18px);opacity:0}}
+.story{padding:0;text-align:center}
+.story p{font-family:Newsreader,serif;font-style:italic;font-weight:400;font-size:clamp(21px,5vw,32px);color:var(--ink);padding:58px 24px;max-width:600px;margin:0 auto;line-height:1.4}
+.story p b{color:var(--sage-d);font-weight:500}
+.band{position:relative;min-height:56svh;display:flex;align-items:center;overflow:hidden;color:#fff}
+.band img.pbg{position:absolute;inset:-16% 0;width:100%;height:132%;object-fit:cover;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#182420dd 25%,#4f7a6744 75%,transparent)}
+.band .wrap{position:relative;z-index:1}
+.band h2{font-weight:800;font-size:clamp(26px,5vw,40px);letter-spacing:-1px;max-width:440px}
+.band h2 em{font-family:Newsreader,serif;font-style:italic;font-weight:400;color:#cfe8d9}
+.band p{color:#dcebe3;max-width:380px;margin-top:10px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage-d);background:var(--sage-l);padding:8px 16px;border-radius:999px;margin-bottom:22px}
 h1{font-weight:800;font-size:clamp(34px,6vw,56px);line-height:1.06;letter-spacing:-1.5px;margin-bottom:18px}
@@ -100,6 +128,8 @@ section{padding:64px 0}
 .faq summary::after{content:"+";font-size:20px;color:var(--sage-d);transition:transform .2s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{color:var(--ink2);font-size:14.5px;padding:0 0 17px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
 footer{background:var(--ink);color:#b9c9c0;padding:28px 0;font-size:13.5px;text-align:center}
 footer a{color:#a8d4bf;text-decoration:none}
 @media(max-width:840px){
@@ -120,21 +150,19 @@ section{padding:48px 0}
 <a class="btn" href="#agendar">Agendar</a>
 </div></nav>
 
-<header class="hero"><div class="wrap hero-grid">
-<div>
+<header class="hero">
+<img class="bg" src="../assets/clin-hero.jpg" alt="Cliente recebendo tratamento facial relaxante" />
+<div class="bokeh" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wrap hero-in">
 <span class="eyebrow">Estética & bem-estar · Salvador/BA</span>
-<h1>Um momento <em>só seu,</em> do começo ao fim</h1>
+<h1>Um momento <em>só seu,</em><br>do começo ao fim</h1>
 <p class="lead">Escolha o tratamento, o dia e o horário em menos de um minuto. Sem telefone ocupado, sem espera, sem complicação.</p>
 <div class="cta-row">
 <a class="btn" href="#agendar">Agendar meu horário</a>
-<a class="btn soft" href="#tratamentos">Ver tratamentos</a>
+<a class="btn soft" href="#tratamentos" style="background:#ffffff1f;border-color:#ffffff44;color:#fff;backdrop-filter:blur(6px)">Ver tratamentos</a>
 </div>
 </div>
-<div class="hero-art">
-<div class="arch"><img src="../assets/clin-hero.jpg" alt="Cliente recebendo tratamento facial relaxante" /></div>
-<div class="tag"><span class="dot"></span><span><b>Agenda aberta</b><small>horários para esta semana</small></span></div>
-</div>
-</div></header>
+</header>
 
 <div class="trust"><div class="wrap">
 <span><i></i>Ambiente climatizado</span>
@@ -142,12 +170,14 @@ section{padding:48px 0}
 <span><i></i>Produtos dermatologicamente testados</span>
 </div></div>
 
+<div class="story rv"><p>Respire fundo. Solte os ombros. <b>O resto é com a gente.</b></p></div>
+
 <section id="tratamentos"><div class="wrap">
 <div class="sec-head">
 <h2>Tratamentos <em>para você</em></h2>
 <p>Cada sessão é planejada para o seu momento. Toque em um tratamento para já agendar.</p>
 </div>
-<div class="treats" id="treats">
+<div class="treats rv" id="treats">
 <div class="treat" data-t="Limpeza de pele" data-d="50 min"><img src="../assets/clin-hero.jpg" alt="Limpeza de pele" /><div class="body"><h3>Limpeza de pele</h3><p>Extração suave, máscara calmante e proteção final. A pele respira de novo.</p><span class="dur">50 min</span><span class="go">Agendar este →</span></div></div>
 <div class="treat" data-t="Massagem relaxante" data-d="60 min"><img src="../assets/clin-massagem.jpg" alt="Massagem relaxante" /><div class="body"><h3>Massagem relaxante</h3><p>Movimentos lentos e óleos aquecidos para dissolver o estresse acumulado.</p><span class="dur">60 min</span><span class="go">Agendar este →</span></div></div>
 <div class="treat" data-t="Drenagem linfática" data-d="60 min"><img src="../assets/clin-oleo.jpg" alt="Drenagem linfática" /><div class="body"><h3>Drenagem linfática</h3><p>Técnica suave que reduz o inchaço e devolve a sensação de leveza.</p><span class="dur">60 min</span><span class="go">Agendar este →</span></div></div>
@@ -155,12 +185,20 @@ section{padding:48px 0}
 </div>
 </div></section>
 
+<div class="band rv">
+<img class="pbg" src="../assets/clin-oleo.jpg" alt="Massagem com óleos em ambiente tranquilo" />
+<div class="wrap">
+<h2>Aqui, o tempo <em>anda devagar</em></h2>
+<p>Ambiente climatizado, música baixa e cada sessão planejada para o seu momento.</p>
+</div>
+</div>
+
 <section class="wizard" id="agendar"><div class="wrap">
 <div class="sec-head">
 <h2>Agende <em>em um minuto</em></h2>
 <p>Três passos e o seu horário fica reservado.</p>
 </div>
-<div class="wiz-card">
+<div class="wiz-card rv">
 <div class="wiz-prog"><i class="done" id="p1"></i><i id="p2"></i><i id="p3"></i></div>
 
 <div class="w-step on" data-step="1">
@@ -193,7 +231,7 @@ section{padding:48px 0}
 
 <section><div class="wrap">
 <div class="sec-head"><h2>Dúvidas <em>frequentes</em></h2></div>
-<div class="faq">
+<div class="faq rv">
 <details><summary>Preciso ligar para agendar?</summary><p>Não. Você escolhe o tratamento, o dia e o horário aqui no site e a reserva chega pronta no WhatsApp da clínica. A equipe só confirma.</p></details>
 <details><summary>E se eu precisar remarcar?</summary><p>Sem problema: é só avisar pelo WhatsApp com antecedência e o horário é remanejado sem custo.</p></details>
 <details><summary>A primeira avaliação é cobrada?</summary><p>A conversa inicial para entender o que você precisa é gratuita e sem compromisso.</p></details>
@@ -283,6 +321,19 @@ document.getElementById('gen').onclick=function(){
  m.classList.add('on');
  document.getElementById('copy-row').style.display='flex';
 };
+// reveals + parallax da faixa
+var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var rvEls=document.querySelectorAll('.rv');
+if(reduced||!('IntersectionObserver' in window)){rvEls.forEach(function(el){el.classList.add('on');});}
+else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.1,rootMargin:'0px 0px -6% 0px'});rvEls.forEach(function(el){io.observe(el);});}
+(function(){
+ if(reduced)return;
+ var bg=document.querySelector('.band .pbg'),band=document.querySelector('.band');
+ if(!bg||!band)return;
+ var tick=false;
+ function upd(){tick=false;var r=band.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){bg.style.transform='translateY('+(r.top*0.16)+'px)';}}
+ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();
+})();
 document.getElementById('copy').onclick=function(){
  var txt=document.getElementById('msg').textContent;var b=document.getElementById('copy');
  function done(){b.textContent='Copiado ✓';setTimeout(function(){b.textContent='Copiar mensagem';},1800);}
