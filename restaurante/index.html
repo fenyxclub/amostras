@@ -4,163 +4,283 @@
 <meta charset="UTF-8" />
 <meta name="robots" content="noindex,nofollow" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sabor da Casa | Amostra Fenyx Club</title>
-<meta name="description" content="Amostra de site imersivo para restaurante com cardápio digital, criada pela Fenyx Club." />
-<style>*{margin:0;padding:0;box-sizing:border-box}
+<title>Sabor da Casa | Cardápio digital e pedido pelo WhatsApp</title>
+<meta name="description" content="Amostra de cardápio digital interativo com pedido pelo WhatsApp, criada pela Fenyx Club." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--cream:#faf5ec;--cream2:#f3eadd;--ink:#2b1a12;--ink2:#6d5c50;--terra:#c2481d;--terra-d:#a03a16;--herb:#4d6b3c;--gold:#d9a441}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#0d0908;color:#fff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{max-width:100%}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
-.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#ff6b4a,#ffb199);z-index:200;box-shadow:0 0 12px #ff6b4a}
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:#0d0908d9;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #ffffff10}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;letter-spacing:1px;font-size:15px}
-.brand .mono{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff6b4a,#ffb199);color:#0d0908;font-weight:800;font-size:16px;box-shadow:0 0 18px #ff6b4a66}
-.nav-cta{background:#ff6b4a;color:#0d0908;font-weight:700;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:14px;min-height:38px;display:inline-flex;align-items:center}
-.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:110px 0 64px;overflow:hidden}
-.fx-aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.fx-aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.6;will-change:transform}
-.fx-aurora .a1{width:52vw;height:52vw;min-width:380px;min-height:380px;left:-12%;top:-20%;background:#ff6b4a3a;animation:drift1 19s ease-in-out infinite alternate}
-.fx-aurora .a2{width:44vw;height:44vw;min-width:320px;min-height:320px;right:-10%;bottom:-26%;background:#ffb19926;animation:drift2 23s ease-in-out infinite alternate}
-@keyframes drift1{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(9vw,6vh,0) scale(1.16)}}
-@keyframes drift2{from{transform:translate3d(0,0,0) scale(1.12)}to{transform:translate3d(-8vw,-5vh,0) scale(1)}}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #ff6b4a55;background:#ff6b4a12;color:#ffb199;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:18px;box-shadow:inset 0 0 22px #ff6b4a22}
-.pill .dot{width:6px;height:6px;border-radius:50%;background:#ff6b4a;box-shadow:0 0 10px #ff6b4a;animation:blink 2.4s ease-in-out infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
-h1{font-size:clamp(32px,6.4vw,54px);line-height:1.08;margin-bottom:18px;letter-spacing:-.5px}
-h1 em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#ff6b4a;text-shadow:0 0 34px #ff6b4a80}
-.lead{color:#c9cede;font-size:clamp(16px,2.4vw,19px);max-width:520px;margin-bottom:30px}
-.cta-row{display:flex;gap:14px;flex-wrap:wrap}
-.cta{display:inline-flex;align-items:center;justify-content:center;background:#ff6b4a;color:#0d0908;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:12px;font-size:16px;min-height:52px;box-shadow:0 10px 34px #ff6b4a44;transition:transform .2s,box-shadow .2s}
-.cta:hover{transform:translateY(-2px);box-shadow:0 14px 40px #ff6b4a5c}
-.cta2{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff2e;color:#fff;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:12px;font-size:16px;min-height:52px;transition:border-color .2s,background .2s}
-.cta2:hover{border-color:#ff6b4a88;background:#ff6b4a14}
-.hero-art{position:relative;display:flex;justify-content:center;z-index:1}
-.logo-card{width:min(300px,64vw);aspect-ratio:1;border-radius:32px;background:radial-gradient(closest-side,#ff6b4a2e,#0d0908);border:1px solid #ff6b4a33;display:flex;align-items:center;justify-content:center;box-shadow:0 0 90px #ff6b4a40,inset 0 0 60px #ff6b4a14;animation:float 7s ease-in-out infinite}
-.logo-card span{font-size:clamp(90px,26vw,150px);font-weight:800;line-height:1;background:linear-gradient(135deg,#ff6b4a,#ffb199);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px #ff6b4a55;font-family:Georgia,serif;font-style:italic}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#8b91ab;font-size:12px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:1}
-.scroll-hint::after{content:"";width:1px;height:34px;background:linear-gradient(#ff6b4a,transparent);animation:drip 1.8s ease-in-out infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-section{padding:72px 0;position:relative}
-.fx-statement{min-height:92svh;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden;background:#ffffff03}
-.fx-big{font-size:clamp(32px,7.6vw,58px);line-height:1.14;font-weight:800;letter-spacing:-1px;max-width:840px;margin:0 auto}
-.fx-big em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#ff6b4a;text-shadow:0 0 34px #ff6b4a80}
-.sec-title{font-size:clamp(24px,4.6vw,32px);margin-bottom:8px}
-.sec-sub{color:#b9c0d8;margin-bottom:32px;max-width:620px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;perspective:1200px}
-.card{background:#ffffff07;border:1px solid #ffffff12;border-radius:16px;padding:24px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px) rotateX(3deg);border-color:#ff6b4a66;box-shadow:0 12px 34px #00000055}
-.card .ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#ff6b4a33,#ffb19922);border:1px solid #ff6b4a44;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
-.card h3{font-size:17px;margin-bottom:8px}
-.card p{color:#b9c0d8;font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.step{background:#ffffff07;border:1px solid #ffffff12;border-radius:16px;padding:24px}
-.step b{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#ff6b4a22;color:#ff6b4a;font-size:18px;margin-bottom:14px}
-.step h3{font-size:16px;margin-bottom:6px}
-.step p{color:#b9c0d8;font-size:15px}
-.final{background:linear-gradient(135deg,#ff6b4a2b,#ff6b4a0a);border:1px solid #ff6b4a45;border-radius:22px;padding:52px 34px;text-align:center}
-.final h2{font-size:clamp(22px,4.4vw,30px);margin-bottom:12px}
-.final p{color:#c6cddd;max-width:520px;margin:0 auto 26px}
-.demo-note{color:#8b91ab;font-size:12.5px;margin-top:14px}
-footer{border-top:1px solid #ffffff12;padding:26px 0;color:#b9c0d8;font-size:14px;text-align:center}
-footer a{color:#ff6b4a;text-decoration:none}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.rv.on{opacity:1;transform:none}
-.cards .card:nth-child(2){transition-delay:.08s}.cards .card:nth-child(3){transition-delay:.16s}.cards .card:nth-child(4){transition-delay:.24s}
-.steps .step:nth-child(2){transition-delay:.08s}.steps .step:nth-child(3){transition-delay:.16s}
-@media(max-width:820px){
-nav .wrap{padding:10px 16px}
-.brand{font-size:14px}
-.hero{padding:104px 0 70px}
-.hero-grid{grid-template-columns:1fr;gap:30px;text-align:center}
-.hero-art{position:absolute;inset:0;z-index:0;align-items:flex-start;pointer-events:none;opacity:.4}
-.hero-grid>div:first-child{position:relative;z-index:1}
-.logo-card{margin-top:-20px;width:min(280px,70vw)}
-.lead{margin-left:auto;margin-right:auto}
-.cta-row{justify-content:center}
-.cta,.cta2{width:100%}
-section{padding:56px 0}
-.fx-aurora i{opacity:.5;filter:blur(56px)}
+body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:200;background:#faf5ecF2;backdrop-filter:blur(10px);border-bottom:1px solid #2b1a1218}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.brand{font-family:Fraunces,serif;font-weight:650;font-size:21px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:9px}
+.brand .flame{width:30px;height:30px;border-radius:50%;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--terra);color:#fff;font-weight:600;font-size:14.5px;text-decoration:none;padding:12px 22px;border:none;border-radius:999px;cursor:pointer;transition:all .18s;min-height:46px;font-family:Inter,sans-serif}
+.btn:hover{background:var(--terra-d);transform:translateY(-1px)}
+.btn.soft{background:#2b1a1214;color:var(--ink)}
+.btn.soft:hover{background:#2b1a1222}
+.hero{position:relative;min-height:86svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#2b1a1233 0%,#2b1a1200 35%,#2b1a12dd 88%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:56px;width:100%}
+.hero .eyebrow{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;background:#faf5ec22;border:1px solid #faf5ec55;padding:7px 15px;border-radius:999px;margin-bottom:16px;backdrop-filter:blur(4px)}
+.hero h1{font-family:Fraunces,serif;font-weight:650;font-size:clamp(38px,7.4vw,72px);line-height:1.02;letter-spacing:-.5px;max-width:640px;margin-bottom:14px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+.hero p{max-width:480px;color:#f3e9dc;font-size:clamp(15px,2.2vw,17.5px);margin-bottom:26px}
+.strip{background:var(--ink);color:#f3e9dc;padding:14px 0}
+.strip .wrap{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-size:13.5px}
+.strip b{color:var(--gold);font-family:Fraunces,serif;font-style:italic;font-weight:500;margin-right:6px}
+.menu{padding:56px 0 90px}
+.menu-head{text-align:center;margin-bottom:26px}
+.menu-head h2{font-family:Fraunces,serif;font-weight:650;font-size:clamp(30px,5.4vw,46px);letter-spacing:-.5px}
+.menu-head p{color:var(--ink2);margin-top:6px}
+.cats{position:sticky;top:61px;z-index:150;display:flex;gap:8px;overflow-x:auto;padding:12px 4px;background:#faf5ecF2;backdrop-filter:blur(10px);scrollbar-width:none;margin-bottom:26px}
+.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;border:1.5px solid #2b1a1230;background:transparent;color:var(--ink2);font-weight:600;font-size:13.5px;padding:9px 18px;border-radius:999px;cursor:pointer;font-family:Inter,sans-serif;transition:all .15s}
+.cat.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.cat-sec{margin-bottom:38px;scroll-margin-top:130px}
+.cat-sec h3{font-family:Fraunces,serif;font-weight:650;font-size:24px;margin-bottom:4px}
+.cat-sec>p{color:var(--ink2);font-size:14px;margin-bottom:18px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.item{background:#fff;border:1px solid #2b1a1212;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.item:hover{box-shadow:0 14px 34px #2b1a1216;transform:translateY(-3px)}
+.item img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.item .body{padding:16px 16px 14px;display:flex;flex-direction:column;flex:1}
+.item h4{font-family:Fraunces,serif;font-weight:650;font-size:17.5px;line-height:1.25}
+.item p{color:var(--ink2);font-size:13.5px;margin:5px 0 12px;flex:1}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-weight:700;font-size:16px}
+.add{background:var(--ink);color:var(--cream);border:none;border-radius:999px;font-weight:600;font-size:13px;padding:9px 16px;cursor:pointer;font-family:Inter,sans-serif;transition:all .15s}
+.add:hover{background:var(--terra)}
+.qty{display:none;align-items:center;gap:12px;background:#2b1a1210;border-radius:999px;padding:4px 8px}
+.qty.on{display:inline-flex}
+.qty button{border:none;background:var(--ink);color:var(--cream);width:26px;height:26px;border-radius:50%;font-size:15px;cursor:pointer;line-height:1}
+.qty span{font-weight:700;min-width:16px;text-align:center}
+.about{padding:70px 0;background:var(--cream2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.about h2{font-family:Fraunces,serif;font-weight:650;font-size:clamp(28px,4.6vw,40px);letter-spacing:-.5px;margin-bottom:14px}
+.about h2 em{font-style:italic;font-weight:500;color:var(--terra)}
+.about p{color:var(--ink2);margin-bottom:12px}
+.hours{margin-top:18px;background:#fff;border:1px solid #2b1a1212;border-radius:16px;padding:16px 18px;font-size:14px}
+.hours div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #2b1a1218}
+.hours div:last-child{border:none}
+.cartbar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,120px);z-index:400;background:var(--ink);color:var(--cream);border:none;border-radius:999px;padding:14px 22px;font-weight:600;font-size:15px;display:flex;gap:14px;align-items:center;cursor:pointer;box-shadow:0 14px 40px #2b1a1255;transition:transform .3s cubic-bezier(.2,.9,.3,1.2);font-family:Inter,sans-serif;white-space:nowrap}
+.cartbar.on{transform:translate(-50%,0)}
+.cartbar .n{background:var(--terra);border-radius:999px;padding:2px 10px;font-size:13.5px}
+.sheet{position:fixed;inset:0;z-index:500;display:none}
+.sheet.on{display:block}
+.sheet .scrim{position:absolute;inset:0;background:#2b1a12aa;backdrop-filter:blur(2px)}
+.sheet .panel{position:absolute;left:0;right:0;bottom:0;max-height:88svh;background:var(--cream);border-radius:24px 24px 0 0;padding:22px 20px 30px;overflow-y:auto;max-width:640px;margin:0 auto}
+.panel .grab{width:44px;height:5px;border-radius:99px;background:#2b1a1230;margin:0 auto 16px}
+.panel h3{font-family:Fraunces,serif;font-weight:650;font-size:24px;margin-bottom:14px}
+.cline{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px dashed #2b1a1222;font-size:14.5px}
+.cline .nm{flex:1}
+.cline .nm small{display:block;color:var(--ink2)}
+.cline .qty{display:inline-flex}
+.c-empty{color:var(--ink2);text-align:center;padding:26px 0;font-style:italic;font-family:Fraunces,serif}
+.mode{display:flex;gap:8px;margin:16px 0}
+.mode button{flex:1;border:1.5px solid #2b1a1230;background:transparent;border-radius:12px;padding:12px;font-weight:600;font-size:14px;cursor:pointer;color:var(--ink2);font-family:Inter,sans-serif}
+.mode button.on{background:var(--herb);border-color:var(--herb);color:#fff}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--ink2);margin-bottom:5px}
+.field input,.field textarea{width:100%;border:1.5px solid #2b1a1228;border-radius:12px;background:#fff;padding:12px 14px;font-size:15px;font-family:Inter,sans-serif;color:var(--ink)}
+.field input:focus,.field textarea:focus{outline:2px solid var(--terra);border-color:transparent}
+.total-row{display:flex;justify-content:space-between;font-weight:700;font-size:17px;padding:14px 0 4px}
+.msg-card{margin-top:16px;background:var(--ink);color:#f3e9dc;border-radius:14px;padding:16px;font-size:14px;white-space:pre-wrap;display:none}
+.msg-card.on{display:block}
+.demo-note{margin-top:12px;font-size:12.5px;color:var(--ink2);font-style:italic;text-align:center}
+footer{background:var(--ink);color:#cbb9a8;padding:26px 0;font-size:13.5px;text-align:center}
+footer a{color:var(--gold);text-decoration:none}
+@media(max-width:840px){
+.hero{min-height:78svh}
+.about-grid{grid-template-columns:1fr;gap:26px}
+.items{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.item .body{padding:12px}
+.item h4{font-size:15.5px}
+.item p{font-size:12.5px}
+.cats{top:57px}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="progress" id="fx-progress"></div>
 <nav><div class="wrap">
-<a class="brand" href="#"><span class="mono">S</span>SABOR DA CASA</a>
-<a class="nav-cta" href="#contato">Cardápio</a>
+<a class="brand" href="#"><span class="flame">🍲</span>Sabor da Casa</a>
+<a class="btn" href="#cardapio">Ver cardápio</a>
 </div></nav>
 
-<header class="hero"><div class="fx-aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i></div><div class="wrap hero-grid">
-<div>
-<div class="pill"><span class="dot"></span>Restaurante · Salvador/BA</div>
-<h1>Comida caseira com <em>gosto de casa</em></h1>
-<p class="lead">Cardápio digital completo: o cliente escolhe pelo celular, chama no WhatsApp e recebe ou retira.</p>
-<div class="cta-row">
-<a class="cta" href="#contato">Ver cardápio</a>
-<a class="cta2" href="#servicos">Como pedir</a>
+<header class="hero">
+<img class="bg" src="../assets/rest-hero.jpg" alt="Chef preparando ingredientes frescos na cozinha" />
+<div class="wrap">
+<span class="eyebrow">Restaurante · Salvador/BA</span>
+<h1>Comida caseira, <em>feita na hora,</em> pedida em 1 minuto</h1>
+<p>Escolha os pratos no cardápio digital, monte o pedido e envie direto para a cozinha pelo WhatsApp. Sem aplicativo, sem cadastro.</p>
+<div class="cta-row"><a class="btn" href="#cardapio">Abrir o cardápio</a></div>
 </div>
-</div>
-<div class="hero-art" aria-hidden="true"><div class="logo-card"><span>S</span></div></div>
-</div>
-<div class="scroll-hint">Role</div>
 </header>
 
-<section class="fx-statement"><div class="fx-aurora" aria-hidden="true"><i class="a1"></i></div><div class="wrap">
-<p class="fx-big rv">O seu prato favorito, <em>a um toque</em> de distância.</p>
+<div class="strip"><div class="wrap">
+<span><b>Ter–Dom</b> 11h às 15h e 18h às 22h</span>
+<span><b>Entrega</b> na região do Centro</span>
+<span><b>Retirada</b> no balcão, sem fila</span>
+</div></div>
+
+<main class="menu" id="cardapio"><div class="wrap">
+<div class="menu-head">
+<h2>O cardápio</h2>
+<p>Toque em "adicionar", monte o pedido e envie. Simples assim.</p>
+</div>
+<div class="cats" id="cats"></div>
+<div id="menu-root"></div>
+</div></main>
+
+<section class="about"><div class="wrap about-grid">
+<img src="../assets/rest-interior.jpg" alt="Salão do restaurante com mesas de madeira e luz natural" />
+<div>
+<h2>Aqui, o tempero <em>é de família</em></h2>
+<p>O Sabor da Casa serve comida de verdade: panela no fogo de manhã, ingrediente fresco da feira e receita que passou de geração em geração.</p>
+<p>O cardápio digital mostra tudo com foto e descrição, e o pedido cai direto na cozinha pelo WhatsApp.</p>
+<div class="hours">
+<div><span>Terça a sexta</span><b>11h–15h · 18h–22h</b></div>
+<div><span>Sábado e domingo</span><b>11h–16h</b></div>
+<div><span>Segunda</span><b>Fechado</b></div>
+</div>
+</div>
 </div></section>
 
-<section id="servicos"><div class="wrap">
-<h2 class="sec-title rv">Do cardápio</h2>
-<p class="sec-sub rv">Fotos, descrições e pedido direto, sem aplicativo e sem comissão.</p>
-<div class="cards">
-<div class="card rv"><div class="ic">🍛</div><h3>Prato do dia</h3><p>Todo dia uma especialidade da casa, fresquinha.</p></div>
-<div class="card rv"><div class="ic">🍽️</div><h3>Executivo completo</h3><p>Almoço completo para a correria do dia a dia.</p></div>
-<div class="card rv"><div class="ic">🍮</div><h3>Sobremesa artesanal</h3><p>Feita na casa, para fechar com chave de ouro.</p></div>
-<div class="card rv"><div class="ic">🥤</div><h3>Bebidas e sucos</h3><p>Sucos naturais e bebidas geladas.</p></div>
-</div>
-</div></section>
+<button class="cartbar" id="cartbar"><span class="n" id="cart-n">0</span> Ver pedido · <span id="cart-total">R$ 0</span></button>
 
-<section style="background:#ffffff05"><div class="wrap">
-<h2 class="sec-title rv">Como funciona</h2>
-<p class="sec-sub rv">Simples do começo ao fim.</p>
-<div class="steps">
-<div class="step rv"><b>1</b><h3>Abre o cardápio</h3><p>No celular, sem baixar nada e sem cadastro.</p></div>
-<div class="step rv"><b>2</b><h3>Monta o pedido</h3><p>Escolhe os itens e chama no WhatsApp.</p></div>
-<div class="step rv"><b>3</b><h3>Recebe ou retira</h3><p>Entrega ou retirada, combinado direto com o restaurante.</p></div>
+<div class="sheet" id="sheet">
+<div class="scrim" id="scrim"></div>
+<div class="panel">
+<div class="grab"></div>
+<h3>Seu pedido</h3>
+<div id="cart-lines"></div>
+<div class="mode" id="mode">
+<button data-mode="Entrega" class="on">Entrega</button>
+<button data-mode="Retirada no balcão">Retirada no balcão</button>
 </div>
-</div></section>
-
-<section id="contato" style="padding-top:56px"><div class="wrap">
-<div class="final rv">
-<h2>Bateu aquela fome?</h2>
-<p>Abra o cardápio e faça o seu pedido agora pelo WhatsApp.</p>
-<div class="cta-row" style="justify-content:center">
-<span class="cta">Ver cardápio</span>
+<div class="field"><label>Seu nome</label><input id="f-nome" type="text" placeholder="Ex.: Maria" autocomplete="name" /></div>
+<div class="field"><label>Observações (opcional)</label><textarea id="f-obs" rows="2" placeholder="Ex.: sem cebola, ponto da carne..."></textarea></div>
+<div class="total-row"><span>Total</span><span id="sheet-total">R$ 0,00</span></div>
+<button class="btn" id="gen" style="width:100%">Gerar pedido para o WhatsApp</button>
+<div class="msg-card" id="msg"></div>
+<div style="margin-top:10px;display:none" id="copy-row"><button class="btn soft" id="copy" style="width:100%">Copiar pedido</button></div>
+<p class="demo-note">Demonstração: no site final, esse botão abre o WhatsApp do restaurante com o pedido pronto para enviar.</p>
 </div>
-<p class="demo-note">Botão de demonstração — no site final ele abre o WhatsApp do negócio.</p>
 </div>
-</div></section>
 
 <footer><div class="wrap">
-Exemplo ilustrativo criado pela <a href="https://fenyxclub.netlify.app/" target="_blank" rel="noopener">Fenyx Club</a>
+Exemplo ilustrativo criado pela <a href="https://fenyxclub.netlify.app/" target="_blank" rel="noopener">Fenyx Club</a> · pratos, preços e horários fictícios
 </div></footer>
 
 <script>
 (function(){
-  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var bar=document.getElementById('fx-progress');
-  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;var p=max>0?(h.scrollTop/max)*100:0;bar.style.width=p+'%';}
-  window.addEventListener('scroll',prog,{passive:true});prog();
-  var els=document.querySelectorAll('.rv');
-  if(reduced||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on');});}
-  else{
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){io.observe(e);});
-  }
+var MENU=[
+ {cat:"Pratos do dia",desc:"O que está saindo da panela hoje",items:[
+  {id:"p1",n:"Executivo da casa",d:"Filé grelhado, arroz soltinho, feijão de caldo e legumes na manteiga.",p:32,img:"../assets/rest-prato1.jpg"},
+  {id:"p2",n:"Prato feito da vovó",d:"Carne de panela macia, purê de mandioca e vinagrete fresquinho.",p:26,img:"../assets/rest-pratos.jpg"}
+ ]},
+ {cat:"Massas",desc:"Feitas na hora, molho da casa",items:[
+  {id:"m1",n:"Farfalle ao pomodoro",d:"Massa gravatinha, tomate fresco, manjericão e parmesão.",p:34,img:"../assets/rest-pasta.jpg"}
+ ]},
+ {cat:"Forno & grelha",desc:"Direto do forno a lenha",items:[
+  {id:"g1",n:"Pizza da casa",d:"Molho artesanal, muçarela, calabresa artesanal e folhas de manjericão.",p:42,img:"../assets/rest-pizza.jpg"}
+ ]},
+ {cat:"Leves & bowls",desc:"Frescos e coloridos",items:[
+  {id:"l1",n:"Bowl tropical",d:"Salmão grelhado, grãos, folhas, manga e molho cítrico.",p:28,img:"../assets/rest-bowl.jpg"},
+  {id:"l2",n:"Salada da horta",d:"Mix de folhas, legumes assados, ovos e vinagrete de ervas.",p:24,img:"../assets/rest-salada.jpg"}
+ ]},
+ {cat:"Sobremesas",desc:"Para fechar com chave de ouro",items:[
+  {id:"s1",n:"Brownie com caramelo",d:"Brownie quente, sorvete de creme e calda de caramelo salgado.",p:18,img:"../assets/rest-sobremesa.jpg"},
+  {id:"s2",n:"Taça de chocolate",d:"Camadas de mousse, creme e crocante de chocolate.",p:16,img:"../assets/rest-sundae.jpg"}
+ ]},
+ {cat:"Bebidas",desc:"Geladas e naturais",items:[
+  {id:"b1",n:"Sucos e drinks da casa",d:"Sabores do dia, sempre com fruta fresca.",p:12,img:"../assets/rest-bebidas.jpg"}
+ ]}
+];
+var cart={};
+var BRL=function(v){return 'R$ '+v.toFixed(2).replace('.',',');};
+var root=document.getElementById('menu-root');
+var catsEl=document.getElementById('cats');
+MENU.forEach(function(sec,si){
+ var c=document.createElement('button');c.className='cat'+(si===0?' on':'');c.textContent=sec.cat;
+ c.onclick=function(){
+  document.querySelectorAll('.cat').forEach(function(x){x.classList.remove('on');});c.classList.add('on');
+  document.getElementById('sec-'+si).scrollIntoView({behavior:'smooth',block:'start'});
+ };
+ catsEl.appendChild(c);
+ var s=document.createElement('div');s.className='cat-sec';s.id='sec-'+si;
+ var h='<h3>'+sec.cat+'</h3><p>'+sec.desc+'</p><div class="items">';
+ sec.items.forEach(function(it){
+  h+='<div class="item"><img src="'+it.img+'" alt="'+it.n+'" loading="lazy" />'+
+     '<div class="body"><h4>'+it.n+'</h4><p>'+it.d+'</p>'+
+     '<div class="row"><span class="price">'+BRL(it.p)+'</span>'+
+     '<button class="add" data-id="'+it.id+'">Adicionar</button>'+
+     '<span class="qty" id="qty-'+it.id+'"><button data-dec="'+it.id+'">−</button><span id="qn-'+it.id+'">0</span><button data-inc="'+it.id+'">+</button></span>'+
+     '</div></div></div>';
+ });
+ s.innerHTML=h+'</div>';
+ root.appendChild(s);
+});
+function find(id){for(var i=0;i<MENU.length;i++){var f=MENU[i].items.find(function(x){return x.id===id;});if(f)return f;}return null;}
+function refresh(){
+ var n=0,total=0;
+ for(var id in cart){var q=cart[id];if(q>0){n+=q;total+=q*find(id).p;}
+  var qe=document.getElementById('qty-'+id),ae=document.querySelector('.add[data-id="'+id+'"]');
+  if(qe&&ae){qe.classList.toggle('on',q>0);ae.style.display=q>0?'none':'';document.getElementById('qn-'+id).textContent=q;}
+ }
+ document.getElementById('cart-n').textContent=n;
+ document.getElementById('cart-total').textContent=BRL(total);
+ document.getElementById('cartbar').classList.toggle('on',n>0);
+ document.getElementById('sheet-total').textContent=BRL(total);
+ renderLines();
+}
+function renderLines(){
+ var box=document.getElementById('cart-lines');
+ var h='',n=0;
+ for(var id in cart){var q=cart[id];if(q<1)continue;n++;
+  var it=find(id);
+  h+='<div class="cline"><div class="nm"><b>'+it.n+'</b><small>'+BRL(it.p)+' cada</small></div>'+
+     '<span class="qty on"><button data-dec="'+id+'">−</button><span>'+q+'</span><button data-inc="'+id+'">+</button></span></div>';
+ }
+ box.innerHTML=n?h:'<div class="c-empty">O pedido está vazio — escolha algo gostoso no cardápio.</div>';
+}
+document.addEventListener('click',function(e){
+ var inc=e.target.closest('[data-inc]'),dec=e.target.closest('[data-dec]'),add=e.target.closest('.add[data-id]');
+ if(inc){cart[inc.dataset.inc]=(cart[inc.dataset.inc]||0)+1;refresh();}
+ else if(dec){var id=dec.dataset.dec;cart[id]=Math.max(0,(cart[id]||0)-1);refresh();}
+ else if(add){var id2=add.dataset.id;cart[id2]=(cart[id2]||0)+1;refresh();}
+});
+var sheet=document.getElementById('sheet');
+document.getElementById('cartbar').onclick=function(){sheet.classList.add('on');};
+document.getElementById('scrim').onclick=function(){sheet.classList.remove('on');};
+document.querySelectorAll('#mode button').forEach(function(b){
+ b.onclick=function(){document.querySelectorAll('#mode button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');};
+});
+document.getElementById('gen').onclick=function(){
+ var lines=[],total=0;
+ for(var id in cart){var q=cart[id];if(q<1)continue;var it=find(id);lines.push('• '+q+'x '+it.n+' — '+BRL(q*it.p));total+=q*it.p;}
+ if(!lines.length){document.getElementById('cart-lines').scrollIntoView();return;}
+ var nome=document.getElementById('f-nome').value.trim()||'(seu nome)';
+ var obs=document.getElementById('f-obs').value.trim();
+ var modo=document.querySelector('#mode button.on').dataset.mode;
+ var txt='Olá! Quero fazer um pedido no Sabor da Casa:\n\n'+lines.join('\n')+'\n\nTotal: '+BRL(total)+'\n'+modo+'\nNome: '+nome+(obs?'\nObs.: '+obs:'')+'\n\nPode confirmar?';
+ var m=document.getElementById('msg');m.textContent=txt;m.classList.add('on');
+ document.getElementById('copy-row').style.display='block';
+};
+document.getElementById('copy').onclick=function(){
+ var txt=document.getElementById('msg').textContent;var b=document.getElementById('copy');
+ function done(){b.textContent='Copiado ✓';setTimeout(function(){b.textContent='Copiar pedido';},1800);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fallback);}else fallback();
+ function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}
+};
+refresh();
 })();
 </script>
 </body>
