@@ -4,163 +4,305 @@
 <meta charset="UTF-8" />
 <meta name="robots" content="noindex,nofollow" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Barbearia Estilo | Amostra Fenyx Club</title>
-<meta name="description" content="Amostra de site imersivo para barbearia, criada pela Fenyx Club." />
-<style>*{margin:0;padding:0;box-sizing:border-box}
+<title>Barbearia Navalha | Corte e barba com hora marcada</title>
+<meta name="description" content="Amostra de site para barbearia com agendamento online, criada pela Fenyx Club." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--paper:#ece4d4;--paper2:#e3d9c5;--ink:#181310;--ink2:#4a4038;--red:#7d2a2a;--brass:#a97f2f;--blue:#2a4a7d}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#0c0a08;color:#fff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{max-width:100%}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
-.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#f5b942,#ffd97a);z-index:200;box-shadow:0 0 12px #f5b942}
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:#0c0a08d9;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #ffffff10}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;letter-spacing:1px;font-size:15px}
-.brand .mono{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f5b942,#ffd97a);color:#0c0a08;font-weight:800;font-size:16px;box-shadow:0 0 18px #f5b94266}
-.nav-cta{background:#f5b942;color:#0c0a08;font-weight:700;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:14px;min-height:38px;display:inline-flex;align-items:center}
-.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:110px 0 64px;overflow:hidden}
-.fx-aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.fx-aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.6;will-change:transform}
-.fx-aurora .a1{width:52vw;height:52vw;min-width:380px;min-height:380px;left:-12%;top:-20%;background:#f5b9423a;animation:drift1 19s ease-in-out infinite alternate}
-.fx-aurora .a2{width:44vw;height:44vw;min-width:320px;min-height:320px;right:-10%;bottom:-26%;background:#ffd97a26;animation:drift2 23s ease-in-out infinite alternate}
-@keyframes drift1{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(9vw,6vh,0) scale(1.16)}}
-@keyframes drift2{from{transform:translate3d(0,0,0) scale(1.12)}to{transform:translate3d(-8vw,-5vh,0) scale(1)}}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #f5b94255;background:#f5b94212;color:#ffd97a;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:18px;box-shadow:inset 0 0 22px #f5b94222}
-.pill .dot{width:6px;height:6px;border-radius:50%;background:#f5b942;box-shadow:0 0 10px #f5b942;animation:blink 2.4s ease-in-out infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
-h1{font-size:clamp(32px,6.4vw,54px);line-height:1.08;margin-bottom:18px;letter-spacing:-.5px}
-h1 em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#f5b942;text-shadow:0 0 34px #f5b94280}
-.lead{color:#c9cede;font-size:clamp(16px,2.4vw,19px);max-width:520px;margin-bottom:30px}
-.cta-row{display:flex;gap:14px;flex-wrap:wrap}
-.cta{display:inline-flex;align-items:center;justify-content:center;background:#f5b942;color:#0c0a08;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:12px;font-size:16px;min-height:52px;box-shadow:0 10px 34px #f5b94244;transition:transform .2s,box-shadow .2s}
-.cta:hover{transform:translateY(-2px);box-shadow:0 14px 40px #f5b9425c}
-.cta2{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff2e;color:#fff;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:12px;font-size:16px;min-height:52px;transition:border-color .2s,background .2s}
-.cta2:hover{border-color:#f5b94288;background:#f5b94214}
-.hero-art{position:relative;display:flex;justify-content:center;z-index:1}
-.logo-card{width:min(300px,64vw);aspect-ratio:1;border-radius:32px;background:radial-gradient(closest-side,#f5b9422e,#0c0a08);border:1px solid #f5b94233;display:flex;align-items:center;justify-content:center;box-shadow:0 0 90px #f5b94240,inset 0 0 60px #f5b94214;animation:float 7s ease-in-out infinite}
-.logo-card span{font-size:clamp(90px,26vw,150px);font-weight:800;line-height:1;background:linear-gradient(135deg,#f5b942,#ffd97a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px #f5b94255;font-family:Georgia,serif;font-style:italic}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#8b91ab;font-size:12px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:1}
-.scroll-hint::after{content:"";width:1px;height:34px;background:linear-gradient(#f5b942,transparent);animation:drip 1.8s ease-in-out infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-section{padding:72px 0;position:relative}
-.fx-statement{min-height:92svh;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden;background:#ffffff03}
-.fx-big{font-size:clamp(32px,7.6vw,58px);line-height:1.14;font-weight:800;letter-spacing:-1px;max-width:840px;margin:0 auto}
-.fx-big em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#f5b942;text-shadow:0 0 34px #f5b94280}
-.sec-title{font-size:clamp(24px,4.6vw,32px);margin-bottom:8px}
-.sec-sub{color:#b9c0d8;margin-bottom:32px;max-width:620px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;perspective:1200px}
-.card{background:#ffffff07;border:1px solid #ffffff12;border-radius:16px;padding:24px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px) rotateX(3deg);border-color:#f5b94266;box-shadow:0 12px 34px #00000055}
-.card .ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#f5b94233,#ffd97a22);border:1px solid #f5b94244;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
-.card h3{font-size:17px;margin-bottom:8px}
-.card p{color:#b9c0d8;font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.step{background:#ffffff07;border:1px solid #ffffff12;border-radius:16px;padding:24px}
-.step b{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#f5b94222;color:#f5b942;font-size:18px;margin-bottom:14px}
-.step h3{font-size:16px;margin-bottom:6px}
-.step p{color:#b9c0d8;font-size:15px}
-.final{background:linear-gradient(135deg,#f5b9422b,#f5b9420a);border:1px solid #f5b94245;border-radius:22px;padding:52px 34px;text-align:center}
-.final h2{font-size:clamp(22px,4.4vw,30px);margin-bottom:12px}
-.final p{color:#c6cddd;max-width:520px;margin:0 auto 26px}
-.demo-note{color:#8b91ab;font-size:12.5px;margin-top:14px}
-footer{border-top:1px solid #ffffff12;padding:26px 0;color:#b9c0d8;font-size:14px;text-align:center}
-footer a{color:#f5b942;text-decoration:none}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.rv.on{opacity:1;transform:none}
-.cards .card:nth-child(2){transition-delay:.08s}.cards .card:nth-child(3){transition-delay:.16s}.cards .card:nth-child(4){transition-delay:.24s}
-.steps .step:nth-child(2){transition-delay:.08s}.steps .step:nth-child(3){transition-delay:.16s}
-@media(max-width:820px){
-nav .wrap{padding:10px 16px}
-.brand{font-size:14px}
-.hero{padding:104px 0 70px}
-.hero-grid{grid-template-columns:1fr;gap:30px;text-align:center}
-.hero-art{position:absolute;inset:0;z-index:0;align-items:flex-start;pointer-events:none;opacity:.4}
-.hero-grid>div:first-child{position:relative;z-index:1}
-.logo-card{margin-top:-20px;width:min(280px,70vw)}
-.lead{margin-left:auto;margin-right:auto}
-.cta-row{justify-content:center}
-.cta,.cta2{width:100%}
-section{padding:56px 0}
-.fx-aurora i{opacity:.5;filter:blur(56px)}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.pole{position:fixed;top:0;left:0;right:0;height:8px;z-index:300;background:repeating-linear-gradient(45deg,var(--red) 0 22px,#f3ead9 22px 44px,var(--blue) 44px 66px,#f3ead9 66px 88px);animation:pole 2.2s linear infinite}
+@keyframes pole{from{background-position:0 0}to{background-position:124.5px 0}}
+nav{position:sticky;top:8px;z-index:200;background:#ece4d4ee;backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 20px}
+.brand{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:3px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand b{color:var(--red)}
+.brand svg{flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--paper);font-weight:600;font-size:14.5px;text-decoration:none;padding:12px 22px;border:2px solid var(--ink);border-radius:4px;cursor:pointer;transition:all .18s;min-height:46px;font-family:Inter,sans-serif}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.hero{padding:52px 0 40px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--red);border:1.5px solid var(--red);padding:6px 14px;border-radius:3px;margin-bottom:20px}
+h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,9vw,104px);line-height:.94;letter-spacing:1px;margin-bottom:20px}
+h1 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;color:var(--red);letter-spacing:0;font-size:.92em}
+.lead{color:var(--ink2);font-size:clamp(15.5px,2.2vw,18px);max-width:460px;margin-bottom:28px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{position:relative}
+.hero-art::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:2px solid var(--ink);border-radius:6px;z-index:0}
+.hero-art img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;filter:sepia(.28) contrast(1.06) saturate(.92);display:block}
+.stamp{position:absolute;z-index:2;right:-10px;bottom:26px;background:var(--red);color:#f3ead9;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:2px;padding:10px 16px;border-radius:4px;transform:rotate(-4deg);box-shadow:0 8px 20px #18131044}
+.ticker{background:var(--ink);color:var(--paper);overflow:hidden;padding:12px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.ticker-track{display:flex;gap:0;width:max-content;animation:tick 26s linear infinite}
+.ticker span{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:4px;white-space:nowrap;padding-right:14px}
+.ticker i{color:var(--brass);font-style:normal;padding-right:14px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:30px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,5.4vw,52px);letter-spacing:2px;line-height:1}
+.sec-head p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:var(--ink2)}
+.svc-list{display:flex;flex-direction:column}
+.svc{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;padding:20px 10px;border-bottom:1.5px dashed #18131055;cursor:pointer;transition:background .15s;position:relative}
+.svc:hover{background:#18131010}
+.svc.sel{background:#18131012;box-shadow:inset 4px 0 0 var(--red)}
+.svc .num{font-family:'Bebas Neue',sans-serif;font-size:34px;color:#18131044}
+.svc.sel .num{color:var(--red)}
+.svc h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(22px,3.6vw,30px);letter-spacing:1.5px;line-height:1.05}
+.svc p{color:var(--ink2);font-size:14.5px;margin-top:2px}
+.svc .meta{text-align:right}
+.svc .time{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:1px;border:1.5px solid var(--ink);padding:4px 10px;border-radius:3px}
+.svc .pick{display:block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--red);letter-spacing:1px;text-transform:uppercase}
+.about{background:var(--ink);color:var(--paper)}
+.about .sec-head{border-color:var(--paper)}
+.about .sec-head p{color:#d8ccb6}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:6px;filter:sepia(.3) contrast(1.05);border:2px solid var(--paper)}
+.about h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(26px,4vw,36px);letter-spacing:2px;margin-bottom:14px}
+.about p{color:#d8ccb6;margin-bottom:14px}
+.about ul{list-style:none;margin-top:8px}
+.about li{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;color:#e8dfcc;font-size:15px}
+.about li::before{content:"—";color:var(--brass);flex:none}
+.book{background:var(--paper2)}
+.steps-nav{display:flex;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+.step-chip{font-size:12.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;padding:8px 14px;border:1.5px solid #18131066;border-radius:3px;color:#18131099}
+.step-chip.done{border-color:var(--ink);color:var(--ink);background:#18131012}
+.step-chip.now{border-color:var(--red);color:var(--red);background:#7d2a2a12}
+.b-step{display:none}
+.b-step.on{display:block;animation:fadein .3s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.b-label{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:2px;margin-bottom:16px}
+.opt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.opt{border:2px solid var(--ink);border-radius:5px;background:var(--paper);padding:14px 12px;cursor:pointer;text-align:center;transition:all .15s;font-family:Inter,sans-serif}
+.opt:hover{transform:translateY(-2px);box-shadow:0 6px 14px #18131022}
+.opt.sel{background:var(--ink);color:var(--paper)}
+.opt b{display:block;font-size:15px;margin-bottom:2px}
+.opt small{color:inherit;opacity:.72;font-size:12.5px}
+.opt .avatar{width:46px;height:46px;border-radius:50%;background:var(--red);color:#f3ead9;font-family:'Bebas Neue',sans-serif;font-size:20px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;letter-spacing:1px}
+.opt.sel .avatar{background:var(--brass);color:var(--ink)}
+.b-nav{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.summary{margin-top:30px;background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:22px;position:relative;overflow:hidden}
+.summary::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:repeating-linear-gradient(45deg,var(--red) 0 16px,#f3ead9 16px 32px,var(--blue) 32px 48px,#f3ead9 48px 64px)}
+.summary h4{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px;margin:6px 0 12px}
+.sum-row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #18131044;font-size:14.5px}
+.sum-row b{font-weight:700}
+.msg-card{margin-top:18px;background:var(--ink);color:#e8dfcc;border-radius:6px;padding:18px;font-size:14.5px;white-space:pre-wrap;display:none}
+.msg-card.on{display:block}
+.demo-note{margin-top:14px;font-size:12.5px;color:var(--ink2);font-style:italic}
+footer{background:var(--ink);color:#d8ccb6;padding:26px 0;font-size:13.5px;text-align:center;border-top:8px solid var(--red)}
+footer a{color:var(--brass);text-decoration:none}
+@media(max-width:840px){
+.hero{padding:34px 0 30px}
+.hero-grid{grid-template-columns:1fr;gap:30px}
+.hero-art{max-width:420px;margin:0 auto;width:100%}
+.about-grid{grid-template-columns:1fr;gap:26px}
+section{padding:48px 0}
+.svc{grid-template-columns:44px 1fr;gap:12px}
+.svc .meta{grid-column:2;text-align:left;margin-top:6px}
+.svc .pick{display:inline-block;margin:8px 0 0 10px}
+.cta-row .btn{flex:1;justify-content:center}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="progress" id="fx-progress"></div>
+<div class="pole" aria-hidden="true"></div>
 <nav><div class="wrap">
-<a class="brand" href="#"><span class="mono">E</span>BARBEARIA ESTILO</a>
-<a class="nav-cta" href="#contato">Agendar</a>
+<a class="brand" href="#"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7d2a2a" stroke-width="2"><path d="M6 3v18M18 3v18M6 8l12 8M18 8L6 16"/></svg>NAVA<b>LHA</b></a>
+<a class="btn" href="#agendar">Agendar horário</a>
 </div></nav>
 
-<header class="hero"><div class="fx-aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i></div><div class="wrap hero-grid">
+<header class="hero"><div class="wrap hero-grid">
 <div>
-<div class="pill"><span class="dot"></span>Barbearia · Salvador/BA</div>
-<h1>Corte e barba <em>no ponto</em>, sem espera</h1>
-<p class="lead">Agende em 1 minuto pelo WhatsApp, escolha o seu horário e chegue com a cadeira pronta para você.</p>
+<span class="eyebrow">Barbearia · Salvador/BA</span>
+<h1>TRADIÇÃO NA NAVALHA, <em>estilo</em> NO CORTE</h1>
+<p class="lead">Escolha o serviço, o barbeiro e o horário sem sair daqui. Você chega e a cadeira já está esperando por você.</p>
 <div class="cta-row">
-<a class="cta" href="#contato">Agendar horário</a>
-<a class="cta2" href="#servicos">Ver serviços</a>
+<a class="btn" href="#agendar">Agendar agora</a>
+<a class="btn ghost" href="#servicos">Ver serviços</a>
 </div>
 </div>
-<div class="hero-art" aria-hidden="true"><div class="logo-card"><span>E</span></div></div>
+<div class="hero-art">
+<img src="../assets/barb-hero.jpg" alt="Barbeiro finalizando um corte degradê" />
+<span class="stamp">DESDE A PRIMEIRA NAVALHADA</span>
 </div>
-<div class="scroll-hint">Role</div>
-</header>
+</div></header>
 
-<section class="fx-statement"><div class="fx-aurora" aria-hidden="true"><i class="a1"></i></div><div class="wrap">
-<p class="fx-big rv">Aqui você não espera. <em>Você agenda.</em></p>
-</div></section>
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker">
+<span>CORTE</span><i>✦</i><span>BARBA</span><i>✦</i><span>NAVALHA</span><i>✦</i><span>SOBRANCELHA</span><i>✦</i><span>PIGMENTAÇÃO</span><i>✦</i>
+<span>CORTE</span><i>✦</i><span>BARBA</span><i>✦</i><span>NAVALHA</span><i>✦</i><span>SOBRANCELHA</span><i>✦</i><span>PIGMENTAÇÃO</span><i>✦</i>
+</div></div>
 
 <section id="servicos"><div class="wrap">
-<h2 class="sec-title rv">Serviços</h2>
-<p class="sec-sub rv">O essencial da barbearia, bem apresentado para o cliente escolher rápido.</p>
-<div class="cards">
-<div class="card rv"><div class="ic">✂️</div><h3>Corte degradê</h3><p>Acabamento fino e estilo do jeito que você pediu.</p></div>
-<div class="card rv"><div class="ic">🪒</div><h3>Barba completa</h3><p>Toalha quente, navalha e produtos de qualidade.</p></div>
-<div class="card rv"><div class="ic">👑</div><h3>Combo corte + barba</h3><p>O pacote completo para sair renovado.</p></div>
-<div class="card rv"><div class="ic">📏</div><h3>Sobrancelha</h3><p>Alinhamento e design para fechar o visual.</p></div>
+<div class="sec-head"><h2>SERVIÇOS</h2><p>toque para escolher e já agendar</p></div>
+<div class="svc-list" id="svc-list">
+<div class="svc" data-svc="Corte degradê" data-dur="40 min"><span class="num">01</span><div><h3>CORTE DEGRADÊ</h3><p>Máquina e tesoura, acabamento na navalha e finalização com pomada.</p></div><div class="meta"><span class="time">40 MIN</span><span class="pick">Escolher →</span></div></div>
+<div class="svc" data-svc="Barba completa" data-dur="30 min"><span class="num">02</span><div><h3>BARBA COMPLETA</h3><p>Toalha quente, navalha, óleo e balm para alinhar e hidratar.</p></div><div class="meta"><span class="time">30 MIN</span><span class="pick">Escolher →</span></div></div>
+<div class="svc" data-svc="Combo corte + barba" data-dur="1h10"><span class="num">03</span><div><h3>COMBO CORTE + BARBA</h3><p>O ritual completo: corte, barba e sobrancelha no mesmo horário.</p></div><div class="meta"><span class="time">1H10</span><span class="pick">Escolher →</span></div></div>
+<div class="svc" data-svc="Sobrancelha" data-dur="15 min"><span class="num">04</span><div><h3>SOBRANCELHA</h3><p>Alinhamento na navalha para fechar o visual com precisão.</p></div><div class="meta"><span class="time">15 MIN</span><span class="pick">Escolher →</span></div></div>
 </div>
 </div></section>
 
-<section style="background:#ffffff05"><div class="wrap">
-<h2 class="sec-title rv">Como funciona</h2>
-<p class="sec-sub rv">Simples do começo ao fim.</p>
-<div class="steps">
-<div class="step rv"><b>1</b><h3>Escolha o serviço</h3><p>O cliente vê tudo organizado na página.</p></div>
-<div class="step rv"><b>2</b><h3>Chama no WhatsApp</h3><p>Um toque e a conversa abre direto com a barbearia.</p></div>
-<div class="step rv"><b>3</b><h3>Chega no horário</h3><p>Sem fila, sem espera: cadeira pronta na hora marcada.</p></div>
+<section class="about"><div class="wrap">
+<div class="sec-head"><h2>A BARBEARIA</h2><p>cadeira, navalha e conversa boa</p></div>
+<div class="about-grid">
+<img src="../assets/barb-interior.jpg" alt="Salão da barbearia com cadeiras clássicas e parede de tijolo" />
+<div>
+<h3>MAIS QUE UM CORTE, UM RITUAL</h3>
+<p>A Navalha é aquela barbearia de bairro com padrão alto: ambiente climatizado, cadeira clássica e barbeiro que lembra como você gosta do corte.</p>
+<ul>
+<li>Atendimento só com hora marcada — nada de sala de espera cheia</li>
+<li>Toalha quente e produtos profissionais em todo serviço</li>
+<li>Lembrete do seu horário direto no seu WhatsApp</li>
+</ul>
+</div>
 </div>
 </div></section>
 
-<section id="contato" style="padding-top:56px"><div class="wrap">
-<div class="final rv">
-<h2>Pronto para o seu próximo corte?</h2>
-<p>Agende pelo WhatsApp e garanta o seu horário ainda hoje.</p>
-<div class="cta-row" style="justify-content:center">
-<span class="cta">Agendar horário</span>
+<section class="book" id="agendar"><div class="wrap">
+<div class="sec-head"><h2>AGENDAR HORÁRIO</h2><p>quatro toques e está marcado</p></div>
+<div class="steps-nav" id="steps-nav">
+<span class="step-chip now" data-s="1">1 · Serviço</span>
+<span class="step-chip" data-s="2">2 · Barbeiro</span>
+<span class="step-chip" data-s="3">3 · Dia</span>
+<span class="step-chip" data-s="4">4 · Horário</span>
 </div>
-<p class="demo-note">Botão de demonstração — no site final ele abre o WhatsApp do negócio.</p>
+
+<div class="b-step on" data-step="1">
+<div class="b-label">QUAL SERVIÇO?</div>
+<div class="opt-grid" id="opt-svc"></div>
+<div class="b-nav"><button class="btn" id="next1" disabled>Continuar →</button></div>
+</div>
+
+<div class="b-step" data-step="2">
+<div class="b-label">COM QUEM?</div>
+<div class="opt-grid">
+<div class="opt" data-barber="Rafa"><span class="avatar">R</span><b>Rafa</b><small>Especialista em degradê</small></div>
+<div class="opt" data-barber="Diego"><span class="avatar">D</span><b>Diego</b><small>Mestre da navalha</small></div>
+<div class="opt" data-barber="Sem preferência"><span class="avatar">✦</span><b>Sem preferência</b><small>O primeiro disponível</small></div>
+</div>
+<div class="b-nav"><button class="btn ghost" data-back="1">← Voltar</button><button class="btn" id="next2" disabled>Continuar →</button></div>
+</div>
+
+<div class="b-step" data-step="3">
+<div class="b-label">QUAL DIA?</div>
+<div class="opt-grid" id="opt-day"></div>
+<div class="b-nav"><button class="btn ghost" data-back="2">← Voltar</button><button class="btn" id="next3" disabled>Continuar →</button></div>
+</div>
+
+<div class="b-step" data-step="4">
+<div class="b-label">QUE HORAS?</div>
+<div class="opt-grid" id="opt-time"></div>
+<div class="b-nav"><button class="btn ghost" data-back="3">← Voltar</button></div>
+</div>
+
+<div class="summary" id="summary" hidden>
+<h4>SEU HORÁRIO</h4>
+<div id="sum-rows"></div>
+<div class="b-nav"><button class="btn" id="gen">Gerar mensagem de agendamento</button></div>
+<div class="msg-card" id="msg"></div>
+<div class="b-nav" id="copy-row" style="display:none"><button class="btn" id="copy">Copiar mensagem</button></div>
+<p class="demo-note">Demonstração: no site final, esse botão abre o WhatsApp da barbearia com a mensagem pronta para enviar.</p>
 </div>
 </div></section>
 
 <footer><div class="wrap">
-Exemplo ilustrativo criado pela <a href="https://fenyxclub.netlify.app/" target="_blank" rel="noopener">Fenyx Club</a>
+Exemplo ilustrativo criado pela <a href="https://fenyxclub.netlify.app/" target="_blank" rel="noopener">Fenyx Club</a> · nomes, serviços e horários fictícios
 </div></footer>
 
 <script>
 (function(){
-  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var bar=document.getElementById('fx-progress');
-  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;var p=max>0?(h.scrollTop/max)*100:0;bar.style.width=p+'%';}
-  window.addEventListener('scroll',prog,{passive:true});prog();
-  var els=document.querySelectorAll('.rv');
-  if(reduced||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on');});}
-  else{
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){io.observe(e);});
-  }
+var state={svc:null,dur:null,barber:null,day:null,dayLabel:null,time:null};
+var svcData=[
+ {n:"Corte degradê",d:"40 min",desc:"Máquina, tesoura e acabamento na navalha"},
+ {n:"Barba completa",d:"30 min",desc:"Toalha quente, navalha e óleo"},
+ {n:"Combo corte + barba",d:"1h10",desc:"O ritual completo no mesmo horário"},
+ {n:"Sobrancelha",d:"15 min",desc:"Alinhamento preciso na navalha"}
+];
+var osvc=document.getElementById('opt-svc');
+svcData.forEach(function(s){
+ var el=document.createElement('div');el.className='opt';el.dataset.svc=s.n;el.dataset.dur=s.d;
+ el.innerHTML='<b>'+s.n+'</b><small>'+s.d+' · '+s.desc+'</small>';
+ osvc.appendChild(el);
+});
+var days=[];
+var dw=['dom','seg','ter','qua','qui','sex','sáb'];
+var mo=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+var t=new Date();
+for(var i=1;i<=7;i++){var d=new Date(t.getTime()+i*864e5);days.push({label:dw[d.getDay()]+' '+d.getDate()+' '+mo[d.getMonth()]});}
+var oday=document.getElementById('opt-day');
+days.forEach(function(dy){
+ var el=document.createElement('div');el.className='opt';
+ el.innerHTML='<b>'+dy.label.split(' ')[0]+'</b><small>'+dy.label.split(' ').slice(1).join(' ')+'</small>';
+ el.dataset.day=dy.label;oday.appendChild(el);
+});
+var times=['09:00','10:00','11:00','13:00','14:00','15:00','16:00','17:00','18:00'];
+var otime=document.getElementById('opt-time');
+times.forEach(function(h){
+ var el=document.createElement('div');el.className='opt';el.dataset.time=h;
+ el.innerHTML='<b>'+h+'</b>';otime.appendChild(el);
+});
+function bind(container,attr,nextBtn,key,extra){
+ container.addEventListener('click',function(e){
+  var o=e.target.closest('.opt');if(!o)return;
+  container.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel');});
+  o.classList.add('sel');state[key]=o.dataset[attr];
+  if(extra)state[extra.k]=o.dataset[extra.k];
+  if(nextBtn)document.getElementById(nextBtn).disabled=false;
+  if(key==='time')buildSummary();
+ });
+}
+bind(osvc,'svc','next1','svc',{k:'dur'});
+bind(document.querySelector('[data-step="2"] .opt-grid'),'barber','next2','barber');
+bind(oday,'day','next3','day');
+bind(otime,'time',null,'time');
+document.querySelectorAll('#svc-list .svc').forEach(function(row){
+ row.addEventListener('click',function(){
+  document.querySelectorAll('#svc-list .svc').forEach(function(r){r.classList.remove('sel');});
+  row.classList.add('sel');
+  state.svc=row.dataset.svc;state.dur=row.dataset.dur;
+  osvc.querySelectorAll('.opt').forEach(function(o){o.classList.toggle('sel',o.dataset.svc===state.svc);});
+  document.getElementById('next1').disabled=false;
+  document.getElementById('agendar').scrollIntoView({behavior:'smooth'});
+ });
+});
+function go(n){
+ document.querySelectorAll('.b-step').forEach(function(s){s.classList.toggle('on',s.dataset.step==String(n));});
+ document.querySelectorAll('.step-chip').forEach(function(c){
+  var s=+c.dataset.s;c.classList.toggle('now',s===n);c.classList.toggle('done',s<n);
+ });
+}
+document.getElementById('next1').onclick=function(){go(2);};
+document.getElementById('next2').onclick=function(){go(3);};
+document.getElementById('next3').onclick=function(){go(4);};
+document.querySelectorAll('[data-back]').forEach(function(b){b.onclick=function(){go(+b.dataset.back);};});
+function buildSummary(){
+ var s=document.getElementById('summary');s.hidden=false;
+ document.getElementById('sum-rows').innerHTML=
+  '<div class="sum-row"><span>Serviço</span><b>'+state.svc+'</b></div>'+
+  '<div class="sum-row"><span>Duração</span><b>'+state.dur+'</b></div>'+
+  '<div class="sum-row"><span>Barbeiro</span><b>'+state.barber+'</b></div>'+
+  '<div class="sum-row"><span>Dia</span><b>'+state.day+'</b></div>'+
+  '<div class="sum-row"><span>Horário</span><b>'+state.time+'</b></div>';
+ s.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+document.getElementById('gen').onclick=function(){
+ var m=document.getElementById('msg');
+ m.textContent='Olá! Quero agendar na Barbearia Navalha:\n\n• Serviço: '+state.svc+' ('+state.dur+')\n• Barbeiro: '+state.barber+'\n• Dia: '+state.day+'\n• Horário: '+state.time+'\n\nPode confirmar?';
+ m.classList.add('on');
+ document.getElementById('copy-row').style.display='flex';
+};
+document.getElementById('copy').onclick=function(){
+ var txt=document.getElementById('msg').textContent;
+ var b=document.getElementById('copy');
+ function done(){b.textContent='Copiado ✓';setTimeout(function(){b.textContent='Copiar mensagem';},1800);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback();});}else fallback();
+ function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}
+};
 })();
 </script>
 </body>
