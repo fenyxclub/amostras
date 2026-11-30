@@ -4,163 +4,291 @@
 <meta charset="UTF-8" />
 <meta name="robots" content="noindex,nofollow" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Clínica Vida | Amostra Fenyx Club</title>
-<meta name="description" content="Amostra de site imersivo para clínica de estética e bem-estar, criada pela Fenyx Club." />
-<style>*{margin:0;padding:0;box-sizing:border-box}
+<title>Clínica Vida | Estética e bem-estar com agendamento online</title>
+<meta name="description" content="Amostra de site para clínica de estética com agendamento guiado, criada pela Fenyx Club." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#f4f7f3;--card:#ffffff;--ink:#182420;--ink2:#5c6d64;--sage:#6f9c88;--sage-d:#4f7a67;--sage-l:#dcebe3;--blush:#e8c8bd}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#0a0a10;color:#fff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{max-width:100%}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
-.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#a78bfa,#c4b5fd);z-index:200;box-shadow:0 0 12px #a78bfa}
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:#0a0a10d9;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #ffffff10}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;letter-spacing:1px;font-size:15px}
-.brand .mono{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#a78bfa,#c4b5fd);color:#0a0a10;font-weight:800;font-size:16px;box-shadow:0 0 18px #a78bfa66}
-.nav-cta{background:#a78bfa;color:#0a0a10;font-weight:700;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:14px;min-height:38px;display:inline-flex;align-items:center}
-.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:110px 0 64px;overflow:hidden}
-.fx-aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.fx-aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.6;will-change:transform}
-.fx-aurora .a1{width:52vw;height:52vw;min-width:380px;min-height:380px;left:-12%;top:-20%;background:#a78bfa3a;animation:drift1 19s ease-in-out infinite alternate}
-.fx-aurora .a2{width:44vw;height:44vw;min-width:320px;min-height:320px;right:-10%;bottom:-26%;background:#c4b5fd26;animation:drift2 23s ease-in-out infinite alternate}
-@keyframes drift1{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(9vw,6vh,0) scale(1.16)}}
-@keyframes drift2{from{transform:translate3d(0,0,0) scale(1.12)}to{transform:translate3d(-8vw,-5vh,0) scale(1)}}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #a78bfa55;background:#a78bfa12;color:#c4b5fd;font-weight:600;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:18px;box-shadow:inset 0 0 22px #a78bfa22}
-.pill .dot{width:6px;height:6px;border-radius:50%;background:#a78bfa;box-shadow:0 0 10px #a78bfa;animation:blink 2.4s ease-in-out infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
-h1{font-size:clamp(32px,6.4vw,54px);line-height:1.08;margin-bottom:18px;letter-spacing:-.5px}
-h1 em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#a78bfa;text-shadow:0 0 34px #a78bfa80}
-.lead{color:#c9cede;font-size:clamp(16px,2.4vw,19px);max-width:520px;margin-bottom:30px}
-.cta-row{display:flex;gap:14px;flex-wrap:wrap}
-.cta{display:inline-flex;align-items:center;justify-content:center;background:#a78bfa;color:#0a0a10;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:12px;font-size:16px;min-height:52px;box-shadow:0 10px 34px #a78bfa44;transition:transform .2s,box-shadow .2s}
-.cta:hover{transform:translateY(-2px);box-shadow:0 14px 40px #a78bfa5c}
-.cta2{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff2e;color:#fff;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:12px;font-size:16px;min-height:52px;transition:border-color .2s,background .2s}
-.cta2:hover{border-color:#a78bfa88;background:#a78bfa14}
-.hero-art{position:relative;display:flex;justify-content:center;z-index:1}
-.logo-card{width:min(300px,64vw);aspect-ratio:1;border-radius:32px;background:radial-gradient(closest-side,#a78bfa2e,#0a0a10);border:1px solid #a78bfa33;display:flex;align-items:center;justify-content:center;box-shadow:0 0 90px #a78bfa40,inset 0 0 60px #a78bfa14;animation:float 7s ease-in-out infinite}
-.logo-card span{font-size:clamp(90px,26vw,150px);font-weight:800;line-height:1;background:linear-gradient(135deg,#a78bfa,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px #a78bfa55;font-family:Georgia,serif;font-style:italic}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#8b91ab;font-size:12px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:1}
-.scroll-hint::after{content:"";width:1px;height:34px;background:linear-gradient(#a78bfa,transparent);animation:drip 1.8s ease-in-out infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-section{padding:72px 0;position:relative}
-.fx-statement{min-height:92svh;display:flex;align-items:center;text-align:center;position:relative;overflow:hidden;background:#ffffff03}
-.fx-big{font-size:clamp(32px,7.6vw,58px);line-height:1.14;font-weight:800;letter-spacing:-1px;max-width:840px;margin:0 auto}
-.fx-big em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:#a78bfa;text-shadow:0 0 34px #a78bfa80}
-.sec-title{font-size:clamp(24px,4.6vw,32px);margin-bottom:8px}
-.sec-sub{color:#b9c0d8;margin-bottom:32px;max-width:620px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;perspective:1200px}
-.card{background:#ffffff07;border:1px solid #ffffff12;border-radius:16px;padding:24px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px) rotateX(3deg);border-color:#a78bfa66;box-shadow:0 12px 34px #00000055}
-.card .ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#a78bfa33,#c4b5fd22);border:1px solid #a78bfa44;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
-.card h3{font-size:17px;margin-bottom:8px}
-.card p{color:#b9c0d8;font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.step{background:#ffffff07;border:1px solid #ffffff12;border-radius:16px;padding:24px}
-.step b{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#a78bfa22;color:#a78bfa;font-size:18px;margin-bottom:14px}
-.step h3{font-size:16px;margin-bottom:6px}
-.step p{color:#b9c0d8;font-size:15px}
-.final{background:linear-gradient(135deg,#a78bfa2b,#a78bfa0a);border:1px solid #a78bfa45;border-radius:22px;padding:52px 34px;text-align:center}
-.final h2{font-size:clamp(22px,4.4vw,30px);margin-bottom:12px}
-.final p{color:#c6cddd;max-width:520px;margin:0 auto 26px}
-.demo-note{color:#8b91ab;font-size:12.5px;margin-top:14px}
-footer{border-top:1px solid #ffffff12;padding:26px 0;color:#b9c0d8;font-size:14px;text-align:center}
-footer a{color:#a78bfa;text-decoration:none}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.rv.on{opacity:1;transform:none}
-.cards .card:nth-child(2){transition-delay:.08s}.cards .card:nth-child(3){transition-delay:.16s}.cards .card:nth-child(4){transition-delay:.24s}
-.steps .step:nth-child(2){transition-delay:.08s}.steps .step:nth-child(3){transition-delay:.16s}
-@media(max-width:820px){
-nav .wrap{padding:10px 16px}
-.brand{font-size:14px}
-.hero{padding:104px 0 70px}
-.hero-grid{grid-template-columns:1fr;gap:30px;text-align:center}
-.hero-art{position:absolute;inset:0;z-index:0;align-items:flex-start;pointer-events:none;opacity:.4}
-.hero-grid>div:first-child{position:relative;z-index:1}
-.logo-card{margin-top:-20px;width:min(280px,70vw)}
-.lead{margin-left:auto;margin-right:auto}
-.cta-row{justify-content:center}
-.cta,.cta2{width:100%}
-section{padding:56px 0}
-.fx-aurora i{opacity:.5;filter:blur(56px)}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:200;background:#f4f7f3ee;backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:17.5px;letter-spacing:-.2px}
+.brand .leaf{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--sage),var(--sage-d));display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--sage-d);color:#fff;font-weight:700;font-size:14.5px;text-decoration:none;padding:12px 24px;border:none;border-radius:999px;cursor:pointer;transition:all .18s;min-height:46px;font-family:Manrope,sans-serif}
+.btn:hover{background:var(--ink);transform:translateY(-1px)}
+.btn.soft{background:#fff;color:var(--ink);border:1.5px solid #18242022}
+.btn.soft:hover{border-color:var(--sage-d);color:var(--sage-d);background:#fff}
+.hero{padding:44px 0 30px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage-d);background:var(--sage-l);padding:8px 16px;border-radius:999px;margin-bottom:22px}
+h1{font-weight:800;font-size:clamp(34px,6vw,56px);line-height:1.06;letter-spacing:-1.5px;margin-bottom:18px}
+h1 em{font-family:Newsreader,serif;font-style:italic;font-weight:400;color:var(--sage-d);letter-spacing:-.5px}
+.lead{color:var(--ink2);font-size:clamp(15.5px,2.2vw,17.5px);max-width:440px;margin-bottom:28px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art .arch{width:min(360px,82vw);aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 30px 70px #4f7a6733;border:6px solid #fff}
+.hero-art img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-art .tag{position:absolute;left:8%;bottom:8%;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 14px 34px #18242022;display:flex;align-items:center;gap:12px}
+.hero-art .tag .dot{width:10px;height:10px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 5px var(--sage-l)}
+.hero-art .tag b{display:block;font-size:14px}
+.hero-art .tag small{color:var(--ink2);font-size:12.5px}
+.trust{padding:26px 0 8px}
+.trust .wrap{display:flex;gap:26px;justify-content:center;flex-wrap:wrap}
+.trust span{display:flex;align-items:center;gap:9px;color:var(--ink2);font-size:14px;font-weight:600}
+.trust i{width:8px;height:8px;border-radius:50%;background:var(--blush);flex:none;font-style:normal}
+section{padding:64px 0}
+.sec-head{text-align:center;max-width:560px;margin:0 auto 40px}
+.sec-head h2{font-weight:800;font-size:clamp(28px,4.6vw,40px);letter-spacing:-1px;margin-bottom:10px}
+.sec-head h2 em{font-family:Newsreader,serif;font-style:italic;font-weight:400;color:var(--sage-d)}
+.sec-head p{color:var(--ink2)}
+.treats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.treat{background:var(--card);border-radius:24px;overflow:hidden;border:1px solid #18242010;cursor:pointer;transition:all .2s;display:flex;flex-direction:column}
+.treat:hover{transform:translateY(-4px);box-shadow:0 18px 40px #4f7a6724}
+.treat.sel{outline:3px solid var(--sage);outline-offset:-3px}
+.treat img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.treat .body{padding:18px 18px 16px}
+.treat h3{font-size:16.5px;font-weight:800;letter-spacing:-.2px}
+.treat p{color:var(--ink2);font-size:13.5px;margin:6px 0 12px}
+.treat .dur{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sage-d);background:var(--sage-l);padding:5px 12px;border-radius:999px}
+.treat .go{display:block;margin-top:10px;font-size:13px;font-weight:800;color:var(--sage-d)}
+.wizard{background:linear-gradient(180deg,#eaf2ec,var(--bg))}
+.wiz-card{max-width:640px;margin:0 auto;background:var(--card);border-radius:28px;border:1px solid #18242010;padding:30px 26px;box-shadow:0 24px 60px #4f7a671c}
+.wiz-prog{display:flex;gap:8px;margin-bottom:24px}
+.wiz-prog i{flex:1;height:5px;border-radius:99px;background:#18242012;overflow:hidden;position:relative;font-style:normal}
+.wiz-prog i.done::after{content:"";position:absolute;inset:0;background:var(--sage);border-radius:99px}
+.w-step{display:none}
+.w-step.on{display:block;animation:up .3s ease}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.w-label{font-size:19px;font-weight:800;letter-spacing:-.3px;margin-bottom:4px}
+.w-sub{color:var(--ink2);font-size:14px;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:1.5px solid #18242018;border-radius:16px;padding:14px;cursor:pointer;text-align:left;background:#fff;transition:all .15s;font-family:Manrope,sans-serif}
+.opt:hover{border-color:var(--sage)}
+.opt.sel{border-color:var(--sage-d);background:var(--sage-l)}
+.opt b{display:block;font-size:14.5px}
+.opt small{color:var(--ink2);font-size:12.5px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px;margin-bottom:16px}
+.day{border:1.5px solid #18242018;border-radius:14px;padding:10px 6px;text-align:center;cursor:pointer;background:#fff;transition:all .15s;font-family:Manrope,sans-serif}
+.day:hover{border-color:var(--sage)}
+.day.sel{border-color:var(--sage-d);background:var(--sage-l)}
+.day b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--ink2)}
+.day span{font-weight:800;font-size:16px}
+.hours{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.hour{border:1.5px solid #18242018;border-radius:999px;padding:9px 4px;text-align:center;font-weight:700;font-size:13.5px;cursor:pointer;background:#fff;transition:all .15s;font-family:Manrope,sans-serif}
+.hour:hover{border-color:var(--sage)}
+.hour.sel{border-color:var(--sage-d);background:var(--sage-d);color:#fff}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--ink2);margin-bottom:5px}
+.field input{width:100%;border:1.5px solid #18242022;border-radius:14px;background:#fff;padding:13px 15px;font-size:15px;font-family:Manrope,sans-serif;color:var(--ink)}
+.field input:focus{outline:2px solid var(--sage);border-color:transparent}
+.w-nav{display:flex;gap:10px;margin-top:20px}
+.w-nav .btn{flex:1}
+.sum{background:var(--sage-l);border-radius:18px;padding:16px 18px;margin-bottom:16px}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;font-size:14.5px}
+.sum b{font-weight:800}
+.msg-card{margin-top:14px;background:var(--ink);color:#dcebe3;border-radius:16px;padding:16px;font-size:14px;white-space:pre-wrap;display:none}
+.msg-card.on{display:block}
+.demo-note{margin-top:12px;font-size:12.5px;color:var(--ink2);font-style:italic;text-align:center}
+.faq{max-width:640px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid #18242010;border-radius:18px;margin-bottom:10px;padding:0 20px}
+.faq summary{cursor:pointer;font-weight:700;font-size:15.5px;padding:17px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::after{content:"+";font-size:20px;color:var(--sage-d);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink2);font-size:14.5px;padding:0 0 17px}
+footer{background:var(--ink);color:#b9c9c0;padding:28px 0;font-size:13.5px;text-align:center}
+footer a{color:#a8d4bf;text-decoration:none}
+@media(max-width:840px){
+.hero-grid{grid-template-columns:1fr;gap:34px}
+.hero{padding:30px 0 20px}
+.hero-art{order:-1}
+.hero-art .arch{width:min(300px,74vw)}
+.opts{grid-template-columns:1fr}
+.cta-row .btn{flex:1}
+section{padding:48px 0}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="progress" id="fx-progress"></div>
 <nav><div class="wrap">
-<a class="brand" href="#"><span class="mono">V</span>CLÍNICA VIDA</a>
-<a class="nav-cta" href="#contato">Agendar</a>
+<a class="brand" href="#"><span class="leaf">❦</span>Clínica Vida</a>
+<a class="btn" href="#agendar">Agendar</a>
 </div></nav>
 
-<header class="hero"><div class="fx-aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i></div><div class="wrap hero-grid">
+<header class="hero"><div class="wrap hero-grid">
 <div>
-<div class="pill"><span class="dot"></span>Estética & bem-estar · Salvador/BA</div>
-<h1>Cuidado com você, <em>do seu jeito</em></h1>
-<p class="lead">Agendamento rápido pelo WhatsApp, sem telefone ocupado e sem fila de espera.</p>
+<span class="eyebrow">Estética & bem-estar · Salvador/BA</span>
+<h1>Um momento <em>só seu,</em> do começo ao fim</h1>
+<p class="lead">Escolha o tratamento, o dia e o horário em menos de um minuto. Sem telefone ocupado, sem espera, sem complicação.</p>
 <div class="cta-row">
-<a class="cta" href="#contato">Agendar avaliação</a>
-<a class="cta2" href="#servicos">Ver tratamentos</a>
+<a class="btn" href="#agendar">Agendar meu horário</a>
+<a class="btn soft" href="#tratamentos">Ver tratamentos</a>
 </div>
 </div>
-<div class="hero-art" aria-hidden="true"><div class="logo-card"><span>V</span></div></div>
+<div class="hero-art">
+<div class="arch"><img src="../assets/clin-hero.jpg" alt="Cliente recebendo tratamento facial relaxante" /></div>
+<div class="tag"><span class="dot"></span><span><b>Agenda aberta</b><small>horários para esta semana</small></span></div>
 </div>
-<div class="scroll-hint">Role</div>
-</header>
+</div></header>
 
-<section class="fx-statement"><div class="fx-aurora" aria-hidden="true"><i class="a1"></i></div><div class="wrap">
-<p class="fx-big rv">Seu horário marcado <em>em um minuto</em>.</p>
-</div></section>
+<div class="trust"><div class="wrap">
+<span><i></i>Ambiente climatizado</span>
+<span><i></i>Profissionais especializadas</span>
+<span><i></i>Produtos dermatologicamente testados</span>
+</div></div>
 
-<section id="servicos"><div class="wrap">
-<h2 class="sec-title rv">Tratamentos</h2>
-<p class="sec-sub rv">Cada serviço explicado com clareza para o cliente agendar sem dúvida.</p>
-<div class="cards">
-<div class="card rv"><div class="ic">✨</div><h3>Limpeza de pele</h3><p>Pele renovada com técnica e cuidado profissional.</p></div>
-<div class="card rv"><div class="ic">💆</div><h3>Massagem relaxante</h3><p>Alívio do estresse em um ambiente tranquilo.</p></div>
-<div class="card rv"><div class="ic">🌿</div><h3>Avaliação gratuita</h3><p>Primeira conversa para entender o que você precisa.</p></div>
-<div class="card rv"><div class="ic">🤲</div><h3>Drenagem linfática</h3><p>Leveza e bem-estar com profissional especializado.</p></div>
+<section id="tratamentos"><div class="wrap">
+<div class="sec-head">
+<h2>Tratamentos <em>para você</em></h2>
+<p>Cada sessão é planejada para o seu momento. Toque em um tratamento para já agendar.</p>
 </div>
-</div></section>
-
-<section style="background:#ffffff05"><div class="wrap">
-<h2 class="sec-title rv">Como funciona</h2>
-<p class="sec-sub rv">Simples do começo ao fim.</p>
-<div class="steps">
-<div class="step rv"><b>1</b><h3>Escolhe o tratamento</h3><p>A página mostra cada serviço de forma clara.</p></div>
-<div class="step rv"><b>2</b><h3>Chama no WhatsApp</h3><p>Contato direto com a clínica, sem intermediário.</p></div>
-<div class="step rv"><b>3</b><h3>Confirma o horário</h3><p>Agendamento rápido, sem telefone ocupado.</p></div>
+<div class="treats" id="treats">
+<div class="treat" data-t="Limpeza de pele" data-d="50 min"><img src="../assets/clin-hero.jpg" alt="Limpeza de pele" /><div class="body"><h3>Limpeza de pele</h3><p>Extração suave, máscara calmante e proteção final. A pele respira de novo.</p><span class="dur">50 min</span><span class="go">Agendar este →</span></div></div>
+<div class="treat" data-t="Massagem relaxante" data-d="60 min"><img src="../assets/clin-massagem.jpg" alt="Massagem relaxante" /><div class="body"><h3>Massagem relaxante</h3><p>Movimentos lentos e óleos aquecidos para dissolver o estresse acumulado.</p><span class="dur">60 min</span><span class="go">Agendar este →</span></div></div>
+<div class="treat" data-t="Drenagem linfática" data-d="60 min"><img src="../assets/clin-oleo.jpg" alt="Drenagem linfática" /><div class="body"><h3>Drenagem linfática</h3><p>Técnica suave que reduz o inchaço e devolve a sensação de leveza.</p><span class="dur">60 min</span><span class="go">Agendar este →</span></div></div>
+<div class="treat" data-t="Pedras quentes" data-d="45 min"><img src="../assets/clin-pedras.jpg" alt="Terapia com pedras quentes" /><div class="body"><h3>Pedras quentes</h3><p>Calor profundo nas costas e ombros para relaxar a musculatura por completo.</p><span class="dur">45 min</span><span class="go">Agendar este →</span></div></div>
 </div>
 </div></section>
 
-<section id="contato" style="padding-top:56px"><div class="wrap">
-<div class="final rv">
-<h2>Pronto para cuidar de você?</h2>
-<p>Agende a sua avaliação pelo WhatsApp e comece hoje.</p>
-<div class="cta-row" style="justify-content:center">
-<span class="cta">Agendar avaliação</span>
+<section class="wizard" id="agendar"><div class="wrap">
+<div class="sec-head">
+<h2>Agende <em>em um minuto</em></h2>
+<p>Três passos e o seu horário fica reservado.</p>
 </div>
-<p class="demo-note">Botão de demonstração — no site final ele abre o WhatsApp do negócio.</p>
+<div class="wiz-card">
+<div class="wiz-prog"><i class="done" id="p1"></i><i id="p2"></i><i id="p3"></i></div>
+
+<div class="w-step on" data-step="1">
+<div class="w-label">Qual tratamento?</div>
+<p class="w-sub">Escolha o cuidado de hoje.</p>
+<div class="opts" id="opts-treat"></div>
+<div class="w-nav"><button class="btn" id="w1" disabled>Continuar →</button></div>
+</div>
+
+<div class="w-step" data-step="2">
+<div class="w-label">Quando fica bom para você?</div>
+<p class="w-sub">Escolha o dia e o horário.</p>
+<div class="days" id="days"></div>
+<div class="hours" id="hours"></div>
+<div class="w-nav"><button class="btn soft" id="back2">← Voltar</button><button class="btn" id="w2" disabled>Continuar →</button></div>
+</div>
+
+<div class="w-step" data-step="3">
+<div class="w-label">Para quem é o horário?</div>
+<p class="w-sub">Só o essencial para reservar.</p>
+<div class="field"><label>Seu nome</label><input id="f-nome" type="text" placeholder="Ex.: Ana" autocomplete="name" /></div>
+<div class="sum" id="sum"></div>
+<div class="w-nav"><button class="btn soft" id="back3">← Voltar</button><button class="btn" id="gen">Reservar horário</button></div>
+<div class="msg-card" id="msg"></div>
+<div class="w-nav" id="copy-row" style="display:none"><button class="btn soft" id="copy">Copiar mensagem</button></div>
+<p class="demo-note">Demonstração: no site final, esse botão abre o WhatsApp da clínica com a reserva pronta para enviar.</p>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="sec-head"><h2>Dúvidas <em>frequentes</em></h2></div>
+<div class="faq">
+<details><summary>Preciso ligar para agendar?</summary><p>Não. Você escolhe o tratamento, o dia e o horário aqui no site e a reserva chega pronta no WhatsApp da clínica. A equipe só confirma.</p></details>
+<details><summary>E se eu precisar remarcar?</summary><p>Sem problema: é só avisar pelo WhatsApp com antecedência e o horário é remanejado sem custo.</p></details>
+<details><summary>A primeira avaliação é cobrada?</summary><p>A conversa inicial para entender o que você precisa é gratuita e sem compromisso.</p></details>
 </div>
 </div></section>
 
 <footer><div class="wrap">
-Exemplo ilustrativo criado pela <a href="https://fenyxclub.netlify.app/" target="_blank" rel="noopener">Fenyx Club</a>
+Exemplo ilustrativo criado pela <a href="https://fenyxclub.netlify.app/" target="_blank" rel="noopener">Fenyx Club</a> · tratamentos, horários e informações fictícios
 </div></footer>
 
 <script>
 (function(){
-  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var bar=document.getElementById('fx-progress');
-  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;var p=max>0?(h.scrollTop/max)*100:0;bar.style.width=p+'%';}
-  window.addEventListener('scroll',prog,{passive:true});prog();
-  var els=document.querySelectorAll('.rv');
-  if(reduced||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on');});}
-  else{
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){io.observe(e);});
-  }
+var st={t:null,d:null,day:null,h:null};
+var TREATS=[
+ {n:"Limpeza de pele",d:"50 min"},
+ {n:"Massagem relaxante",d:"60 min"},
+ {n:"Drenagem linfática",d:"60 min"},
+ {n:"Pedras quentes",d:"45 min"}
+];
+var ot=document.getElementById('opts-treat');
+TREATS.forEach(function(t){
+ var el=document.createElement('button');el.className='opt';el.type='button';
+ el.innerHTML='<b>'+t.n+'</b><small>'+t.d+'</small>';
+ el.onclick=function(){
+  ot.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel');});
+  el.classList.add('sel');st.t=t.n;st.d=t.d;
+  document.getElementById('w1').disabled=false;
+ };
+ ot.appendChild(el);
+});
+document.querySelectorAll('.treat').forEach(function(tr){
+ tr.addEventListener('click',function(){
+  document.querySelectorAll('.treat').forEach(function(x){x.classList.remove('sel');});
+  tr.classList.add('sel');
+  st.t=tr.dataset.t;st.d=tr.dataset.d;
+  ot.querySelectorAll('.opt').forEach(function(o){o.classList.toggle('sel',o.querySelector('b').textContent===st.t);});
+  document.getElementById('w1').disabled=false;
+  document.getElementById('agendar').scrollIntoView({behavior:'smooth'});
+ });
+});
+var dw=['dom','seg','ter','qua','qui','sex','sáb'];
+var mo=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+var daysEl=document.getElementById('days');
+var t0=new Date();
+for(var i=1;i<=7;i++){
+ (function(){
+  var d=new Date(t0.getTime()+i*864e5);
+  var el=document.createElement('button');el.className='day';el.type='button';
+  el.innerHTML='<b>'+dw[d.getDay()]+'</b><span>'+d.getDate()+'</span><br><small style="color:var(--ink2);font-size:11px">'+mo[d.getMonth()]+'</small>';
+  var label=dw[d.getDay()]+', '+d.getDate()+' de '+mo[d.getMonth()];
+  el.onclick=function(){
+   daysEl.querySelectorAll('.day').forEach(function(x){x.classList.remove('sel');});
+   el.classList.add('sel');st.day=label;check2();
+  };
+  daysEl.appendChild(el);
+ })();
+}
+var hoursEl=document.getElementById('hours');
+['09:00','10:00','11:00','14:00','15:00','16:00','17:00','18:00'].forEach(function(h){
+ var el=document.createElement('button');el.className='hour';el.type='button';el.textContent=h;
+ el.onclick=function(){
+  hoursEl.querySelectorAll('.hour').forEach(function(x){x.classList.remove('sel');});
+  el.classList.add('sel');st.h=h;check2();
+ };
+ hoursEl.appendChild(el);
+});
+function check2(){document.getElementById('w2').disabled=!(st.day&&st.h);}
+function go(n){
+ document.querySelectorAll('.w-step').forEach(function(s){s.classList.toggle('on',s.dataset.step==String(n));});
+ for(var i=1;i<=3;i++){document.getElementById('p'+i).classList.toggle('done',i<=n);}
+}
+document.getElementById('w1').onclick=function(){go(2);};
+document.getElementById('back2').onclick=function(){go(1);};
+document.getElementById('w2').onclick=function(){
+ document.getElementById('sum').innerHTML=
+  '<div><span>Tratamento</span><b>'+st.t+'</b></div>'+
+  '<div><span>Duração</span><b>'+st.d+'</b></div>'+
+  '<div><span>Dia</span><b>'+st.day+'</b></div>'+
+  '<div><span>Horário</span><b>'+st.h+'</b></div>';
+ go(3);
+};
+document.getElementById('back3').onclick=function(){go(2);};
+document.getElementById('gen').onclick=function(){
+ var nome=document.getElementById('f-nome').value.trim()||'(seu nome)';
+ var m=document.getElementById('msg');
+ m.textContent='Olá! Quero reservar um horário na Clínica Vida:\n\n• Tratamento: '+st.t+' ('+st.d+')\n• Dia: '+st.day+'\n• Horário: '+st.h+'\n• Nome: '+nome+'\n\nPode confirmar?';
+ m.classList.add('on');
+ document.getElementById('copy-row').style.display='flex';
+};
+document.getElementById('copy').onclick=function(){
+ var txt=document.getElementById('msg').textContent;var b=document.getElementById('copy');
+ function done(){b.textContent='Copiado ✓';setTimeout(function(){b.textContent='Copiar mensagem';},1800);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fallback);}else fallback();
+ function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}
+};
 })();
 </script>
 </body>
